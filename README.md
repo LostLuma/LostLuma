@@ -2,4 +2,4 @@ beep boop
 
 ---
 
-No longer active on GitHub. You can find me on [my website](https://lostluma.net) and [code.lostluma.net](https://code.lostluma.net/LostLuma).
+No longer active on GitHub. You can find me and my projects on [lostluma.net](https://lostluma.net).
